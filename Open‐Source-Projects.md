@@ -1,6 +1,6 @@
 ## In-Progress
-- [`OpenPokeAPI`](https://github.com/edonv/OpenPokeAPI)
-  - [`SwiftPokeAPI`](https://github.com/edonv/SwiftPokeAPI)
+- [OpenPokeAPI](https://github.com/edonv/OpenPokeAPI)
+  - [SwiftPokeAPI](https://github.com/edonv/SwiftPokeAPI)
 - Allen & Heath Qu-Series Swift Package
   - Plus an app for creating/saving/recalling scenes/settings without an active connection.
 - X32/M32 Swift Package
@@ -25,14 +25,14 @@
 - [SwiftUITriangle](https://github.com/edonv/SwiftUITriangle)
 
 ## Ongoing
-- [`CommonExtensions`](https://github.com/edonv/CommonExtensions)
+- [CommonExtensions](https://github.com/edonv/CommonExtensions)
 
 ## "Complete"
-- [`JSONValue`](https://github.com/edonv/JSONValue)
-- [`AsyncButton`](https://github.com/edonv/AsyncButton)
-- [`DocumentScannerView`](https://github.com/edonv/DocumentScannerView)
+- [JSONValue](https://github.com/edonv/JSONValue)
+- [AsyncButton](https://github.com/edonv/AsyncButton)
+- [DocumentScannerView](https://github.com/edonv/DocumentScannerView)
 
 ## On-Hold
-- [`OrOther`](https://github.com/edonv/OrOther)
-- [`SwiftUIShareSheet`](https://github.com/edonv/SwiftUIShareSheet)
+- [OrOther](https://github.com/edonv/OrOther)
+- [SwiftUIShareSheet](https://github.com/edonv/SwiftUIShareSheet)
 - [OBS Vimeo Integration](https://github.com/edonv/obs-vimeo-integration)
